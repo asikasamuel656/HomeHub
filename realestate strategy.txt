@@ -1,0 +1,5 @@
+Strategy for the realestate project
+
+✔ So i'll have to work on the view property page to  align with the property it was clicked in this will go with the javascript
+all the properties will be on display none but the property that was clicked will be at display block and all the details will not be the same according to the properties
+you can also see other apartments when you click on the view all button so all  those should also be able to view property
